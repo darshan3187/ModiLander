@@ -48,7 +48,7 @@ export const ContactPage: React.FC = () => {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs text-white/40 uppercase tracking-wider font-bold">Developer Studio</span>
-                  <span className="text-white font-medium text-base">ZwP</span>
+                  <a href="https://www.zwpstudios.com/" target="_blank" rel="noopener noreferrer" className="text-white font-medium text-base underline decoration-white/20 hover:decoration-white transition-colors underline-offset-4 w-fit">ZwP</a>
                 </div>
               </div>
 

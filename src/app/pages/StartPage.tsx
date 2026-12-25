@@ -360,7 +360,9 @@ export const StartPage: React.FC = () => {
           </div>
           <div className="flex flex-col leading-tight">
             <span className="text-xs font-black tracking-[4px] text-white/90 uppercase">Modi_Lander</span>
-            <span className="text-[8px] tracking-[2px] font-medium" style={{ color: "rgba(255,255,255,0.4)" }}>by Prince &amp; Smit</span>
+            <span className="text-[8px] tracking-[2px] font-medium" style={{ color: "rgba(255,255,255,0.4)" }}>
+              by <a href="https://www.zwpstudios.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors underline decoration-white/20 hover:decoration-white underline-offset-2">ZWP</a>
+            </span>
           </div>
         </div>
         <div className="flex gap-2">

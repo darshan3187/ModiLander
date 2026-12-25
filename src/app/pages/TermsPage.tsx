@@ -36,7 +36,7 @@ export const TermsPage: React.FC = () => {
           <section>
             <h2 className="text-xl font-bold text-white/80 mb-3 tracking-wide">3. Intellectual Property Rights</h2>
             <p>
-              All original content, features, gameplay mechanics, UI design, and functionality are owned by the creators of ModiLander (Prince & Smit) and are protected by international copyright and intellectual property laws. You may not reproduce, distribute, or create derivative works from this website without explicit permission.
+              All original content, features, gameplay mechanics, UI design, and functionality are owned by the creators of ModiLander (<a href="https://www.zwpstudios.com/" target="_blank" rel="noopener noreferrer" className="text-white/90 hover:text-white transition-colors underline decoration-white/20 hover:decoration-white underline-offset-4">ZwP</a>) and are protected by international copyright and intellectual property laws. You may not reproduce, distribute, or create derivative works from this website without explicit permission.
             </p>
           </section>
 
